@@ -1,60 +1,57 @@
-Sales Prediction Using Simple Linear Regression
-Project Overview
-This project implements a Linear Regression model to predict sales using a real-world retail dataset called the Superstore Dataset.
-
-The model uses Quantity and Discount as input features to predict Sales.
-
+WEEK 1 - SALES PREDICTION USING SIMPLE LINEAR REGRESSION
+Subject
+Machine Learning
 Objective
-To understand and implement a basic Linear Regression model using Python and Machine Learning techniques to predict sales based on numerical input features.
-
+To understand and implement a basic Linear Regression model using a real-world retail dataset to predict sales based on numerical input features.
 Dataset Details
-Dataset Name: Superstore Dataset – Final
+Dataset Name: Superstore Dataset - Final
 Dataset File: Sample - Superstore.csv
-Source: Kaggle
-Dataset Link: https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
-The dataset contains retail transaction details, including order information, customer segments, product categories, quantity, discount, sales and profit.
-
+Platform: Kaggle
+Tools Used: Python, Jupyter Notebook
+Input Features (X)
+Quantity
+Discount
+Target Variable (Y)
+Sales
 Technologies Used
 Python
 Pandas
 NumPy
 Scikit-learn
 Jupyter Notebook
-GitHub
-Input Features and Target Variable
-Input Features (X):
-
-Quantity
-Discount
-Target Variable (y):
-
-Sales
-Implementation Steps
-Load the dataset using Pandas.
-Explore the dataset using head(), shape, columns and dtypes.
-Select Quantity and Discount as input features.
-Select Sales as the target variable.
-Split the dataset into 80% training data and 20% testing data.
-Create a Linear Regression model using Scikit-learn.
-Train the model using the fit() method.
-Predict sales values using the predict() method.
-Evaluate the model using Mean Absolute Error (MAE) and R² Score.
-Model Evaluation
-The model performance is evaluated using:
-
-Mean Absolute Error (MAE): Measures the average absolute difference between actual and predicted sales values.
-R² Score: Measures how well the model explains the variation in sales.
-Project Files
-Week1_Sales_Prediction.ipynb - Jupyter Notebook containing the Python code and execution outputs.
-README.md - Project description and implementation details.
-Sample - Superstore.csv - Dataset file (optional).
+Tasks Performed
+Loaded the Superstore dataset using Pandas.
+Displayed the first five records.
+Explored dataset shape, column names and data types.
+Selected input features (Quantity and Discount).
+Selected Sales as the target variable.
+Split the dataset into training and testing sets.
+Built a Linear Regression model.
+Trained the model using training data.
+Predicted sales values using testing data.
+Evaluated model performance using Mean Squared Error (MSE) and R² Score.
+Algorithm
+Linear Regression
+Evaluation Metrics
+Mean Squared Error (MSE)
+R² Score
+Expected Output
+First five rows of the dataset.
+Dataset shape.
+Column names and data types.
+Selected input features (X).
+Selected target variable (Y).
+Training and testing dataset shapes.
+Predicted sales values.
+Mean Squared Error (MSE).
+R² Score.
 Learning Outcomes
-Understand how to load and explore datasets using Pandas.
-Identify input features and target variables.
-Understand training and testing datasets.
-Implement Linear Regression using Scikit-learn.
-Predict sales values using a trained model.
-Evaluate model performance using MAE and R² Score.
-Learn to upload and manage projects using GitHub.
-Author
-SNOWLIN J
+Learned to load and explore datasets using Pandas.
+Understood input features and target variables.
+Learned training and testing data splitting.
+Implemented a Linear Regression model using Scikit-learn.
+Predicted sales values using a trained model.
+Evaluated model performance using MSE and R² Score.
+Learned to upload and manage project files using GitHub.
+Conclusion
+Successfully implemented a Linear Regression model to predict sales using the Superstore dataset and evaluated its performance using Mean Squared Error and R² Score.
